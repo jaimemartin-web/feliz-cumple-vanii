@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101c22">
+<title>Para ti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<section id="wait" class="screen">
+  <h1 id="wTitle" class="big"></h1>
+  <p id="wMsg" class="lead"></p>
+  <p id="wAside" class="muted"></p>
+  <div id="count" class="count" role="timer" aria-live="off"></div>
+  <p id="wReturn" class="muted"></p>
+</section>
+
+<section id="gate" class="screen" hidden>
+  <p id="g1" class="big"></p>
+  <div id="g2" hidden>
+    <h1 id="gTitle" class="big"></h1>
+    <p class="num" id="gAge"></p>
+    <p class="date" id="gDate"></p>
+    <button id="enter" class="btn">Entrar</button>
+  </div>
+</section>
+
+<main id="main" hidden>
+  <section id="hero" class="screen">
+    <h2 id="heroTitle" class="big hero-t"></h2>
+    <div class="hero-meta"><span id="hDate"></span><span id="hAge" class="num"></span></div>
+  </section>
+
+  <section id="memories" class="sec">
+    <h2 class="h2">Algunas cosas que me recuerdan a ti</h2>
+    <div id="board" class="board"></div>
+    <dialog id="sheet"><h3 id="sTitle" class="h3"></h3><p id="sText" class="serif"></p><button class="btn" id="sClose">Cerrar</button></dialog>
+  </section>
+
+  <section id="admire" class="sec fog">
+    <h2 class="h2">21 cosas que admiro de ti</h2>
+    <div id="chapters"></div>
+  </section>
+
+  <section id="left" class="sec deep">
+    <h2 class="h2">Cosas que me dejaste</h2>
+    <p id="leftIntro" class="serif intro"></p>
+    <div id="sky" class="sky"></div>
+    <p id="skyNote" class="serif note" aria-live="polite">Toca una palabra.</p>
+  </section>
+
+  <section id="gifts" class="sec">
+    <h2 class="h2">🎁 Abre cuando quieras…</h2>
+    <div id="giftList" class="cards"></div>
+    <dialog id="gd"><button id="gClose" class="gx" aria-label="Cerrar">✕</button><h3 id="gT" class="h3"></h3><div id="gb"></div></dialog>
+  </section>
+
+  <section id="letter" class="sec fog">
+    <h2 class="h2">La carta</h2>
+    <article id="letterBody" class="letter"></article>
+  </section>
+
+  <section id="epilogue" class="screen epi">
+    <h2 class="muted rv">Si algún día vuelves aquí…</h2>
+    <div id="epiLines"></div>
+  </section>
+
+  <section id="closing" class="screen">
+    <h2 class="big rv" id="cTitle"></h2>
+    <p class="num rv" id="cAge"></p>
+    <p class="lead rv" id="cMsg"></p>
+    <p class="rv" id="cSig"></p>
+    <p class="muted rv"><span id="cPs"></span><span id="cMango"></span></p>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
