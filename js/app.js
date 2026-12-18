@@ -92,6 +92,12 @@
     $('#main').hidden = false;
     scrollTo({ top: 0, behavior: 'instant' });
     build();
+    if (!review) {
+      $('#hero').classList.add('hero-enter');
+      const title = $('#heroTitle');
+      title.tabIndex = -1;
+      title.focus({ preventScroll: true });
+    }
   }
 
   const giftIcons = {
@@ -350,9 +356,6 @@
       code.value = '';
       $('#wait').hidden = true;
       enter();
-      const title = $('#heroTitle');
-      title.tabIndex = -1;
-      title.focus({ preventScroll: true });
     });
   }
 })();

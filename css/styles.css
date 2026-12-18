@@ -189,6 +189,30 @@ a { color: inherit; text-underline-offset: .2em; }
 .hero-meta { display: flex; align-items: baseline; gap: 1.5rem; margin-block-start: 1.7rem; font: italic 1.6rem var(--serif); color: var(--mg); }
 .hero-meta .num { font-size: 3.2rem; color: var(--tx); }
 
+@media (prefers-reduced-motion: no-preference) {
+  #hero.hero-enter::before {
+    transform-origin: var(--light-position);
+    animation: hero-light .96s var(--ease-out) both;
+  }
+  .hero-enter .hero-t { animation: hero-title .85s var(--ease-out); }
+  .hero-enter #hDate { animation: hero-detail .52s var(--ease-out) .31s both; }
+  .hero-enter #hAge { animation: hero-detail .65s var(--ease-out) .4s both; }
+}
+
+@keyframes hero-light {
+  from { opacity: 0; transform: scale(.76); }
+  45% { opacity: 1; }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes hero-title {
+  from { opacity: .45; clip-path: inset(0 0 100%); transform: translateY(.32em); }
+  to { opacity: 1; clip-path: inset(-14% -4%); transform: translateY(0); }
+}
+@keyframes hero-detail {
+  from { opacity: 0; transform: translateY(.55em) scale(.88); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
 .interlude { padding-block: clamp(4.75rem, 10vw, 9rem) clamp(5rem, 12vw, 10rem); }
 .punchline {
   max-inline-size: 15ch;

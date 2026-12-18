@@ -27,7 +27,7 @@ const birthdayConfig = {
   ],
 
   epilogue: [
-    "Si algún día vuelves a abrir esta página…",
+    "Si algún día vuelves a abrir esta página",
     "No importa cuánto tiempo haya pasado ni dónde estemos.",
     "Espero que estés bien.",
     "Y si estás leyendo esto y te estás riendo de alguna de las pendejadas que puse aquí, entonces supongo que hice bien mi trabajo."
